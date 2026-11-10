@@ -12,12 +12,6 @@ typedef struct Number{
 
 }Number;
 
-Position init();
-int push(Position head, double number);
-int pop(Position head, double* number);
-int calculate(Position head, char operation);
-int readFile(Position head);
-void freeStack(Position head);
 
 Position init(){
 
@@ -123,12 +117,14 @@ int readFile(Position head){
     return 0;
 }
 
-void freeStack(Position head){
+int freeStack(Position head){
 
     double temp = 0;
 
     while(head->next != NULL)
         pop(head, &temp);
+
+    return 0;
 }
 
 int main(){
