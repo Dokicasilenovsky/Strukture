@@ -38,13 +38,6 @@ typedef struct _folder {
     FolderP subdir;
 } Folder;
 
-typedef struct _folderStog* FolderStogP;
-
-typedef struct _item {
-    char name;
-    FolderStogP next;
-} FolderStog;
-
 FolderP allocate(){
 
     FolderP newf = (FolderP)malloc(sizeof(Folder));
